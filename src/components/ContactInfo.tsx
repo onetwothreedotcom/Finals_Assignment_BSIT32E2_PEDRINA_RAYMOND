@@ -22,19 +22,19 @@ export default function ContactInfo() {
       {/* Header */}
       <div
         style={{
-          backgroundColor: "#ffffff",
-          border: "1px solid #e5e7eb",
+          backgroundColor: "var(--surface)",
+          border: "1px solid var(--border-color)",
           borderRadius: "20px",
           padding: "28px",
-          boxShadow: "0 10px 24px rgba(15, 23, 42, 0.08)",
-          color: "#0f172a",
+          boxShadow: "0 10px 24px rgba(0, 0, 0, 0.15)",
+          color: "var(--text-color)",
         }}
       >
         <h2 style={{ marginTop: 0, marginBottom: "12px" }}>
           Let’s Connect
         </h2>
 
-        <p style={{ color: "#475569", lineHeight: 1.8, marginBottom: 0 }}>
+        <p style={{ color: "var(--text-color)", lineHeight: 1.8, marginBottom: 0 }}>
           Thank you for visiting my website. I’m open to conversations,
           collaborations, and feedback.
         </p>
@@ -56,19 +56,19 @@ export default function ContactInfo() {
           <div
             key={item.title}
             style={{
-              backgroundColor: "#ffffff",
-              border: "1px solid #e5e7eb",
+              backgroundColor: "var(--surface)",
+              border: "1px solid var(--border-color)",
               borderRadius: "18px",
               padding: "22px",
               textAlign: "center",
-              color: "#0f172a",
+              color: "var(--text-color)",
             }}
           >
             <h3 style={{ marginTop: 0 }}>{item.title}</h3>
             <p
               style={{
                 margin: 0,
-                color: "#475569",
+                color: "var(--text-color)",
                 fontSize: item.title === "Email" ? "0.85rem" : "1rem", // smaller font for email
               }}
             >
@@ -81,13 +81,13 @@ export default function ContactInfo() {
       {/* Social Buttons */}
       <div
         style={{
-          backgroundColor: "#ffffff",
-          border: "1px solid #e5e7eb",
+          backgroundColor: "var(--surface)",
+          border: "1px solid var(--border-color)",
           borderRadius: "18px",
           padding: "22px",
         }}
       >
-        <h3 style={{ marginTop: 0, color: "#0f172a" }}>
+        <h3 style={{ marginTop: 0, color: "var(--text-color)" }}>
           Connect With Me
         </h3>
 
@@ -126,9 +126,9 @@ export default function ContactInfo() {
             href="mailto:pedrinaraymond@gmail.com"
             style={buttonStyle("#ea4335")}
           >
-            <svg width="18" height="18" viewBox="0 0 24 24">
-              <path fill="white" d="M12 13.065L0 6V18h24V6l-12 7.065z" />
-              <path fill="white" d="M12 10.935L24 4H0l12 6.935z" />
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 13.065L0 6V18h24V6l-12 7.065z" />
+              <path d="M12 10.935L24 4H0l12 6.935z" />
             </svg>
             Gmail
           </a>

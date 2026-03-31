@@ -14,7 +14,7 @@ export default function Header({ title, subtitle }: HeaderProps) {
       <p
         style={{
           margin: "0 0 10px",
-          color: "#3b82f6",
+          color: "var(--link-color)",
           fontWeight: 700,
           letterSpacing: "0.08em",
           textTransform: "uppercase",
@@ -28,7 +28,7 @@ export default function Header({ title, subtitle }: HeaderProps) {
         style={{
           fontSize: "clamp(2rem, 4vw, 3.2rem)",
           margin: "0 0 12px",
-          color: "#f8fafc",
+          color: "var(--text-color)",
         }}
       >
         {title}
@@ -38,7 +38,7 @@ export default function Header({ title, subtitle }: HeaderProps) {
         style={{
           maxWidth: "700px",
           margin: "0 auto",
-          color: "#cbd5e1",
+          color: "var(--text-color)",
           fontSize: "1.05rem",
           lineHeight: 1.7,
         }}

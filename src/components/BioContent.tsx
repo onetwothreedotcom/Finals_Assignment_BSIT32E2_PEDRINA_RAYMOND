@@ -9,19 +9,19 @@ export default function BioContent() {
       {/* Main Story */}
       <div
         style={{
-          backgroundColor: "#ffffff",
-          border: "1px solid #e5e7eb",
+        backgroundColor: "var(--surface)",
+          border: "1px solid var(--border-color)",
           borderRadius: "20px",
           padding: "28px",
-          boxShadow: "0 10px 24px rgba(15, 23, 42, 0.08)",
-          color: "#0f172a",
+          boxShadow: "0 10px 24px rgba(0, 0, 0, 0.15)",
+          color: "var(--text-color)",
         }}
       >
         <h2 style={{ marginTop: 0, marginBottom: "16px" }}>
           My Story
         </h2>
 
-        <p style={{ color: "#000000", lineHeight: 1.9 }}>
+        <p style={{ color: "var(--text-color)", lineHeight: 1.9 }}>
           Hi! I’m <strong>Raymond O. Pedriña</strong>, a 3rd year Information
           Technology student with a strong interest in web development and
           software engineering. I am currently focused on building modern,
@@ -29,7 +29,7 @@ export default function BioContent() {
           and basic backend tools.
         </p>
 
-        <p style={{ color: "#000000", lineHeight: 1.9 }}>
+        <p style={{ color: "var(--text-color)", lineHeight: 1.9 }}>
           As part of my studies, I have been developing my skills in software
           development, database design, and information assurance and security.
           I enjoy analyzing how systems are structured—from user interfaces to
@@ -37,7 +37,7 @@ export default function BioContent() {
           reliable applications.
         </p>
 
-        <p style={{ color: "#000000", lineHeight: 1.9 }}>
+        <p style={{ color: "var(--text-color)", lineHeight: 1.9 }}>
           I have also worked on academic and personal projects such as simple
           web applications and system-based projects, where I applied concepts
           like CRUD operations, database integration, and user interface
@@ -45,14 +45,14 @@ export default function BioContent() {
           skills and my ability to think critically.
         </p>
 
-        <p style={{ color: "#000000", lineHeight: 1.9 }}>
+        <p style={{ color: "var(--text-color)", lineHeight: 1.9 }}>
           What motivates me in programming is the ability to turn ideas into
           real and useful systems. I value continuous learning, attention to
           detail, and problem-solving, which help me grow steadily as a
           developer.
         </p>
 
-        <p style={{ color: "#000000", lineHeight: 1.9, marginBottom: 0 }}>
+        <p style={{ color: "var(--text-color)", lineHeight: 1.9, marginBottom: 0 }}>
           Outside of coding, I spend time exploring new technologies, watching
           tutorials, and staying updated with industry trends. I also enjoy
           listening to music and finding inspiration from other developers and
@@ -89,15 +89,15 @@ export default function BioContent() {
           <div
             key={item.title}
             style={{
-              backgroundColor: "#f8fafc",
-              border: "1px solid #e5e7eb",
+              backgroundColor: "var(--surface-soft)",
+              border: "1px solid var(--border-color)",
               borderRadius: "18px",
               padding: "22px",
-              color: "#0f172a",
+              color: "var(--text-color)",
             }}
           >
             <h3 style={{ marginTop: 0 }}>{item.title}</h3>
-            <p style={{ marginBottom: 0, color: "#000000", lineHeight: 1.8 }}>
+            <p style={{ marginBottom: 0, color: "var(--text-color)", lineHeight: 1.8 }}>
               {item.text}
             </p>
           </div>

@@ -2,9 +2,9 @@ export default function Footer() {
   return (
     <footer
       style={{
-        borderTop: "1px solid #e5e7eb",
+        borderTop: "1px solid var(--border-color)",
         marginTop: "48px",
-        backgroundColor: "#f9fafb",
+        backgroundColor: "var(--surface-soft)",
       }}
     >
       <div
@@ -13,12 +13,12 @@ export default function Footer() {
           margin: "0 auto",
           padding: "24px 20px",
           textAlign: "center",
-          color: "#6b7280",
+          color: "var(--text-color)",
           lineHeight: 1.7,
         }}
       >
-        <p style={{ margin: "0 0 6px", fontWeight: 600, color: "#111827" }}>
-          Thanks for visiting my personal website
+        <p style={{ margin: "0 0 6px", fontWeight: 600, color: "var(--text-color)" }}>
+          Thanks for visiting~~~~
         </p>
         <p style={{ margin: 0 }}>
           © 2026 Raymond O. Pedriña. Built with React and TypeScript.

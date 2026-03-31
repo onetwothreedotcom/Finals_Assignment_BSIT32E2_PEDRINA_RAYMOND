@@ -14,7 +14,7 @@ export default function HeroSection() {
       <div>
         <p
           style={{
-            color: "#60a5fa",
+          color: "var(--link-color)",
             fontWeight: 700,
             marginBottom: "10px",
             textTransform: "uppercase",
@@ -30,7 +30,7 @@ export default function HeroSection() {
             fontSize: "clamp(1.8rem, 3.5vw, 3rem)",
             lineHeight: 1.2,
             margin: "0 0 16px",
-            color: "#f8fafc",
+            color: "var(--text-color)",
           }}
         >
           An aspiring web developer creating clean and practical user experiences.
@@ -38,7 +38,7 @@ export default function HeroSection() {
 
         <p
           style={{
-            color: "#cbd5e1",
+            color: "var(--text-color)",
             lineHeight: 1.8,
             fontSize: "1rem",
             marginBottom: "24px",
@@ -59,8 +59,8 @@ export default function HeroSection() {
             to="/about"
             style={{
               textDecoration: "none",
-              backgroundColor: "#3b82f6",
-              color: "#ffffff",
+            backgroundColor: "var(--link-color)",
+            color: "#ffffff",
               padding: "12px 18px",
               borderRadius: "12px",
               fontWeight: 700,
@@ -74,9 +74,9 @@ export default function HeroSection() {
             to="/contact"
             style={{
               textDecoration: "none",
-              backgroundColor: "#ffffff",
-              color: "#0f172a",
-              border: "1px solid #d1d5db",
+            backgroundColor: "var(--surface)",
+            color: "var(--text-color)",
+            border: "1px solid var(--border-color)",
               padding: "12px 18px",
               borderRadius: "12px",
               fontWeight: 700,
@@ -89,8 +89,8 @@ export default function HeroSection() {
 
       <div
         style={{
-          background: "linear-gradient(135deg, #dbeafe, #f8fafc)",
-          border: "1px solid #bfdbfe",
+          background: "linear-gradient(135deg, var(--surface), var(--surface-soft))",
+          border: "1px solid var(--border-color)",
           borderRadius: "24px",
           padding: "28px",
           boxShadow: "0 12px 30px rgba(15, 23, 42, 0.2)",
@@ -98,40 +98,40 @@ export default function HeroSection() {
       >
         <div
           style={{
-            backgroundColor: "#ffffff",
+            backgroundColor: "var(--surface-soft)",
             borderRadius: "18px",
             padding: "22px",
-            border: "1px solid #e5e7eb",
+            border: "1px solid var(--border-color)",
           }}
         >
-          <h3 style={{ marginTop: 0, marginBottom: "14px", color: "#0f172a" }}>
+          <h3 style={{ marginTop: 0, marginBottom: "14px", color: "var(--text-color)" }}>
             Quick Snapshot
           </h3>
 
           <div style={{ display: "grid", gap: "14px" }}>
             <div>
-              <p style={{ margin: "0 0 4px", fontWeight: 700, color: "#0f172a" }}>
+              <p style={{ margin: "0 0 4px", fontWeight: 700, color: "var(--text-color)" }}>
                 Currently learning
               </p>
-              <p style={{ margin: 0, color: "#475569" }}>
+              <p style={{ margin: 0, color: "var(--text-color)" }}>
                 React, TypeScript, React Router, and reusable UI components
               </p>
             </div>
 
             <div>
-              <p style={{ margin: "0 0 4px", fontWeight: 700, color: "#0f172a" }}>
+              <p style={{ margin: "0 0 4px", fontWeight: 700, color: "var(--text-color)" }}>
                 Interests
               </p>
-              <p style={{ margin: 0, color: "#475569" }}>
+              <p style={{ margin: 0, color: "var(--text-color)" }}>
                 Frontend development, clean design, and responsive pages
               </p>
             </div>
 
             <div>
-              <p style={{ margin: "0 0 4px", fontWeight: 700, color: "#0f172a" }}>
+              <p style={{ margin: "0 0 4px", fontWeight: 700, color: "var(--text-color)" }}>
                 Goal
               </p>
-              <p style={{ margin: 0, color: "#475569" }}>
+              <p style={{ margin: 0, color: "var(--text-color)" }}>
                 Become a confident full-stack developer and build useful projects
               </p>
             </div>
